@@ -2,6 +2,15 @@
 
 Digital greeting cards shared as a link. React (Vite) frontend + Spring Boot 3 backend.
 
+# CardLink
+
+Interactive digital greeting cards shared as a link. Make a wish, blow out candles using your microphone, add photos and music, and track opens.
+
+🔗 **Live demo:** [cardlink-ten.vercel.app](https://cardlink-ten.vercel.app)
+
+**Tech:** React, Vite, Spring Boot 3, Java 17, PostgreSQL (Neon), Docker, Render, Vercel
+
+
 ## Features
 - Envelope that opens with a tap, typewriter message, confetti
 - Birthday: recipient makes a wish, then blows out candles by blowing into the microphone (tap fallback)
